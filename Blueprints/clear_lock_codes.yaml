@@ -4,6 +4,7 @@ blueprint:
     Clears lock user codes from a range of code slots across one or more
     Z-Wave locks. Useful for bulk-resetting guest codes or wiping all
     programmed codes at once.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/clear_lock_codes.yaml
   domain: script
   input:
     locks:

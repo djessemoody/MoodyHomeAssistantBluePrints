@@ -5,6 +5,7 @@ blueprint:
     baseline. The baseline can come from a reference sensor or a static
     value. Uses hysteresis (separate on/off thresholds) to prevent rapid
     cycling.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/trigger_fan_on_high_humidity.yaml
   domain: automation
   input:
     humidity_sensor:

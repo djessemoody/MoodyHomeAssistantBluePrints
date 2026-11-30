@@ -3,6 +3,7 @@ blueprint:
   description: >
     Locks one or more door locks at once. Useful for a "goodnight" or
     "leaving home" routine.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/lock_all_doors.yaml
   domain: script
   input:
     locks:

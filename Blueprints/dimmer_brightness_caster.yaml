@@ -3,6 +3,7 @@ blueprint:
   description: >
     When a dimmer switch changes brightness, cast that brightness
     level to one or more target lights.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/dimmer_brightness_caster.yaml
   domain: automation
   input:
     source_dimmer:

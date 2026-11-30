@@ -8,6 +8,7 @@ blueprint:
     action input is optional and defaults to doing nothing. Hold actions repeat
     on a configurable interval until the button is released, making them ideal
     for smooth brightness ramping.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/zwave_4button_scene_controller.yaml
   domain: automation
   input:
     zwave_device:
