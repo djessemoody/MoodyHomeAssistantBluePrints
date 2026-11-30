@@ -3,7 +3,7 @@ blueprint:
   description: >
     Map actions to button presses on a Z-Wave 4-button scene controller such as
     the Zooz ZEN37 Wall Remote. Works with any Z-Wave device that sends Central
-    Scene events on Scene 001 through Scene 004. Supports single tap through 5x
+    Scene events for scenes 001 through 004. Supports single tap through 5x
     tap, hold, and release for all four buttons (up to 28 actions total). Each
     action input is optional and defaults to doing nothing. Hold actions repeat
     on a configurable interval until the button is released, making them ideal
@@ -220,49 +220,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed
     id: btn1_tap
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed2x
     id: btn1_tap_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed3x
     id: btn1_tap_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed4x
     id: btn1_tap_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed5x
     id: btn1_tap_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyHeldDown
     id: btn1_hold
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyReleased
     id: btn1_release
   # Button 2 (Scene 002)
@@ -270,49 +277,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed
     id: btn2_tap
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed2x
     id: btn2_tap_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed3x
     id: btn2_tap_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed4x
     id: btn2_tap_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed5x
     id: btn2_tap_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyHeldDown
     id: btn2_hold
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyReleased
     id: btn2_release
   # Button 3 (Scene 003)
@@ -320,49 +334,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyPressed
     id: btn3_tap
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyPressed2x
     id: btn3_tap_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyPressed3x
     id: btn3_tap_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyPressed4x
     id: btn3_tap_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyPressed5x
     id: btn3_tap_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyHeldDown
     id: btn3_hold
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 003
+      command_class: 91
+      property_key: "003"
       value: KeyReleased
     id: btn3_release
   # Button 4 (Scene 004)
@@ -370,49 +391,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyPressed
     id: btn4_tap
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyPressed2x
     id: btn4_tap_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyPressed3x
     id: btn4_tap_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyPressed4x
     id: btn4_tap_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyPressed5x
     id: btn4_tap_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyHeldDown
     id: btn4_hold
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 004
+      command_class: 91
+      property_key: "004"
       value: KeyReleased
     id: btn4_release
 

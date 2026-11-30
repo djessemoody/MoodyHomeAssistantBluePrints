@@ -24,7 +24,7 @@ Automatically turns off a light or switch after a configurable number of seconds
 
 ### Z-Wave Scene Controller / Remote Switch
 
-Map actions to button presses on any Z-Wave device that supports Central Scene (Scene 001 / Scene 002). Originally built around the Zooz ZEN34 remote switch, but should work with any compatible Z-Wave device including:
+Map actions to button presses on any Z-Wave device that supports Central Scene (scene 001 / 002). Originally built around the Zooz ZEN34 remote switch, but should work with any compatible Z-Wave device including:
 
 - Zooz ZEN34 Remote Switch
 - Zooz ZEN32 Scene Controller (main paddle)
@@ -39,7 +39,7 @@ Supports single tap through 5x tap, hold, and release for both the upper and low
 
 ### Z-Wave 4-Button Scene Controller
 
-Map actions to button presses on a Z-Wave 4-button scene controller such as the Zooz ZEN37 Wall Remote. Works with any Z-Wave device that sends Central Scene events on Scene 001 through Scene 004. Supports single tap through 5x tap, hold, and release for all four buttons (up to 28 actions total).
+Map actions to button presses on a Z-Wave 4-button scene controller such as the Zooz ZEN37 Wall Remote. Works with any Z-Wave device that sends Central Scene events for scenes 001 through 004. Supports single tap through 5x tap, hold, and release for all four buttons (up to 28 actions total).
 
 [![Open your Home Assistant instance and show the blueprint import dialog with this blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fdjessemoody%2FMoodyHomeAssistantBluePrints%2Fblob%2Fmain%2FBlueprints%2Fzwave_4button_scene_controller.yaml)
 

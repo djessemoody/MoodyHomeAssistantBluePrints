@@ -2,7 +2,7 @@ blueprint:
   name: Z-Wave Scene Controller / Remote Switch
   description: >
     Map actions to button presses on any Z-Wave device that supports Central
-    Scene (Scene 001 / Scene 002). Originally built around the Zooz ZEN34
+    Scene (scene 001 / 002). Originally built around the Zooz ZEN34
     remote switch, but should work with any Z-Wave device that sends Central
     Scene events with two buttons or paddles. Supports single tap through 5x
     tap, hold, and release for both the upper and lower buttons (up to 14
@@ -132,49 +132,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed
     id: tap_up
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed2x
     id: tap_up_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed3x
     id: tap_up_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed4x
     id: tap_up_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyPressed5x
     id: tap_up_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyHeldDown
     id: hold_up
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 001
+      command_class: 91
+      property_key: "001"
       value: KeyReleased
     id: release_up
   # Lower Button / Paddle (Scene 002)
@@ -182,49 +189,56 @@ trigger:
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed
     id: tap_down
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed2x
     id: tap_down_2x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed3x
     id: tap_down_3x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed4x
     id: tap_down_4x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyPressed5x
     id: tap_down_5x
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyHeldDown
     id: hold_down
   - platform: event
     event_type: zwave_js_value_notification
     event_data:
       device_id: !input zwave_device
-      label: Scene 002
+      command_class: 91
+      property_key: "002"
       value: KeyReleased
     id: release_down
 
