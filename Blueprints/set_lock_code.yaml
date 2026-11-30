@@ -5,6 +5,7 @@ blueprint:
     Useful for programming the same guest or family code on multiple doors
     at once. The locks are configured once at setup; the code slot and PIN
     are entered each time the script is run.
+  source_url: https://github.com/djessemoody/MoodyHomeAssistantBluePrints/blob/main/Blueprints/set_lock_code.yaml
   domain: script
   input:
     locks:
